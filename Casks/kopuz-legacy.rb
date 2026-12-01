@@ -1,6 +1,6 @@
 cask "kopuz-legacy" do
-  version "1.0.1"
-  sha256 "624160a47e18724f4bc480043e0da2b9c5d86355be593054308b763fd1c57d0c"
+  version "1.1.0"
+  sha256 "36e3a8d13fb6ab8f9332b662fa6e293f5281a1730db06532db91fa5c99e0ee59"
 
   url "https://github.com/Kopuz-org/kopuz/releases/download/v#{version}/Kopuz-Legacy-#{version}-aarch64.dmg"
   name "Kopuz Legacy"
