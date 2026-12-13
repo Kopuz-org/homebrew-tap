@@ -1,6 +1,6 @@
 cask "kopuz" do
-  version "1.2.0"
-  sha256 "857ad93bca9d42adebc39cddcc9f087528201826e7b67a42402a2e9363adfd8c"
+  version "1.2.1"
+  sha256 "c514d3db40c54f81de6ec21041fca7b77b5379b1aef498aa1d6167ea3c836f4e"
 
   url "https://github.com/Kopuz-org/kopuz/releases/download/v#{version}/Kopuz_#{version}_aarch64.dmg"
   name "Kopuz"
